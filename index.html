@@ -1,0 +1,105 @@
+Initial website prototype
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Users, Briefcase, Network, Mail } from "lucide-react";
+
+export default function NUPMClubWebsite() {
+  return (
+    <div className="min-h-screen bg-white text-black">
+      {/* Navbar */}
+      <nav className="flex justify-between items-center p-6 border-b">
+        <div className="flex items-center gap-3">
+          <img src="/logo.png" alt="NUPM Logo" className="h-10" />
+          <h1 className="font-bold text-lg">NU Project Management Club</h1>
+        </div>
+        <div className="flex gap-6 text-sm font-medium">
+          <a href="#about">About</a>
+          <a href="#networking">Networking</a>
+          <a href="#career">Career Guidance</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      {/* Hero */}
+      <section className="text-center py-24 px-6 bg-red-600 text-white">
+        <h2 className="text-4xl font-bold mb-4">Northeastern University Project Management Club</h2>
+        <p className="max-w-2xl mx-auto mb-6">
+          Empowering future project leaders through collaboration, networking,
+          and professional development opportunities.
+        </p>
+        <Button className="bg-black text-white">Join the Club</Button>
+      </section>
+
+      {/* About */}
+      <section id="about" className="py-20 px-6 max-w-6xl mx-auto">
+        <h3 className="text-3xl font-bold mb-6">About Us</h3>
+        <p className="text-gray-700 leading-relaxed">
+          The Northeastern University Project Management Club connects
+          students interested in project management, consulting, and
+          leadership roles. Our mission is to create opportunities for
+          students to develop practical skills, engage with industry
+          professionals, and collaborate on real-world projects.
+        </p>
+      </section>
+
+      {/* Features */}
+      <section className="py-20 px-6 bg-gray-100">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+          <Card>
+            <CardContent className="p-6 text-center">
+              <Users className="mx-auto mb-4" size={40} />
+              <h4 className="font-semibold text-xl mb-2">Networking</h4>
+              <p className="text-gray-600">
+                Connect with fellow students, alumni, and industry
+                professionals through events and workshops.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6 text-center">
+              <Briefcase className="mx-auto mb-4" size={40} />
+              <h4 className="font-semibold text-xl mb-2">Career Guidance</h4>
+              <p className="text-gray-600">
+                Learn from experienced project managers and explore
+                career paths in consulting, tech, and leadership roles.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6 text-center">
+              <Network className="mx-auto mb-4" size={40} />
+              <h4 className="font-semibold text-xl mb-2">Community</h4>
+              <p className="text-gray-600">
+                Collaborate on initiatives, student projects, and
+                professional development programs.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-20 px-6 max-w-4xl mx-auto text-center">
+        <Mail className="mx-auto mb-4" size={40} />
+        <h3 className="text-3xl font-bold mb-4">Contact Us</h3>
+        <p className="text-gray-600 mb-6">
+          Interested in joining the club or collaborating with us?
+          Reach out through our email or social media platforms.
+        </p>
+
+        <div className="flex justify-center gap-4">
+          <Button>Instagram</Button>
+          <Button>LinkedIn</Button>
+          <Button>Email</Button>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-black text-white text-center py-6">
+        <p>© 2026 Northeastern University Project Management Club</p>
+      </footer>
+    </div>
+  );
+}
